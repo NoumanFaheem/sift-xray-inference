@@ -1,0 +1,36 @@
+{
+    "model_name": "Region-Aware Six-Zone SIFT",
+    "dataset": "NIH ChestX-ray14 (CXR8)",
+    "labels": [
+        "Atelectasis",
+        "Effusion",
+        "Pneumothorax",
+        "Pneumonia",
+        "Consolidation"
+    ],
+    "zone_names": [
+        "R_upper",
+        "R_middle",
+        "R_lower",
+        "L_upper",
+        "L_middle",
+        "L_lower"
+    ],
+    "visual_words": 100,
+    "features_per_zone": 100,
+    "total_features": 600,
+    "sift_step": 8,
+    "sift_keypoint_size": 16,
+    "image_size": 512,
+    "clahe_clip_limit": 2.0,
+    "clahe_tile_grid": [
+        8,
+        8
+    ],
+    "classifier": "StandardScaler + LinearSVC",
+    "C": 0.01,
+    "decision_threshold": 0.0,
+    "training_split": "train",
+    "opencv_version": "4.14.0",
+    "sklearn_version": "1.6.1"
+}
